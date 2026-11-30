@@ -3,7 +3,7 @@
 name: Bug report
 description: Something is broken or does not do what the docs say.
 title: "[Bug]: "
-labels: ["bug"]
+labels: ["type: bug"]
 type: Bug
 body:
   - type: markdown
@@ -22,11 +22,11 @@ body:
       label: Project
       description: Which project is this about?
       options:
+        - sic-code-reviewer
+        - kitchen-table
         - sic-pr-caddie
-        - sicrules
-        - Morning paper (edition-engine)
         - Org files (.github)
-        - Not sure
+        - Other or not sure
     validations:
       required: true
   - type: textarea

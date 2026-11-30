@@ -1,0 +1,71 @@
+# Issue form. Syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+# For moving a dependency, runtime, tool or pinned action to a newer version. Dependabot's own pull requests
+# need no issue; a hand-made upgrade (a major version, a folded set of bumps, a runtime move) does.
+name: Upgrade
+description: Move a dependency, runtime or tool to a newer version.
+title: "[Upgrade]: "
+labels: ["type: upgrade"]
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when a dependency, a runtime (Python, Node), a tool or a pinned action should move to a newer version.
+
+        Dependabot's pull requests do not need an issue. An upgrade that needs code changes, a major version, or several bumps folded into one change does.
+
+        **A vulnerable dependency?** If the problem is already public (a published advisory), this form is fine; say so below. If it is not public yet, follow [SECURITY.md](https://github.com/thesiclab/.github/blob/main/SECURITY.md) instead.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      description: Which project is this about?
+      options:
+        - sic-code-reviewer
+        - kitchen-table
+        - sic-pr-caddie
+        - Org files (.github)
+        - Other or not sure
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: What moves
+      description: The package, runtime or tool, from which version to which.
+      placeholder: e.g. vitest 2.1.5 to 5.1.1
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why now
+      description: A fix we need, a security advisory, an end of support date, or a feature we want. Link the release notes or advisory.
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: What could break
+      description: Breaking changes in the release notes, code that needs to change, and anything the tests do not cover.
+    validations:
+      required: false
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: How will we know the upgrade is finished?
+      value: |
+        - The new version is pinned (lockfile or workflow updated)
+        - CI is green
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the open and closed issues and pull requests (including Dependabot's) and did not find this upgrade.
+          required: true
+        - label: I agree to follow the [Code of Conduct](https://github.com/thesiclab/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true

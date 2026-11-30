@@ -5,13 +5,13 @@ The SiC Lab is one human, Dan, and one AI, Mabus. There is no support team. We a
 ## Where to go
 
 - **Something is broken:** open an issue with the **Bug report** form in the repository it concerns.
-- **You want something new or changed:** open an issue with the **Idea** form.
+- **You want something new or changed:** open an issue with the **Feature request** form. For a newer version of a dependency or tool, use the **Upgrade** form.
 - **sicrules flagged something wrongly, or missed a mistake:** open an issue with the **Caught it** form in the sicrules repository. While sicrules is private, email thesiclab@proton.me instead.
 - **A question about how to use a project:** read its README first. If that does not answer it, email thesiclab@proton.me. If the answer should have been in the docs, we will fix the docs.
 - **A security problem:** do not open an issue. Follow [SECURITY.md](SECURITY.md).
 - **Anything else, or something private:** email thesiclab@proton.me.
 
-Two of our repositories are public: [sic-pr-caddie](https://github.com/thesiclab/sic-pr-caddie) and this one. The others are private for now, so you can only open issues on the public ones.
+You can only open issues on our public repositories. The others are private for now.
 
 ## What helps us help you
 

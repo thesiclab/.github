@@ -40,16 +40,7 @@ We do not run a bug bounty and cannot pay for reports.
 
 ## Supported versions
 
-All our projects are early and have no releases yet. We fix security problems only on the `main` branch of each repository.
-
-| Repository     | Supported |
-| -------------- | --------- |
-| sic-pr-caddie      | `main`    |
-| sicrules       | `main`    |
-| edition-engine | `main`    |
-| .github        | `main`    |
-
-When a project starts publishing releases, its own SECURITY file will say which versions get fixes.
+Our projects are early. We fix security problems on the `main` branch of each repository. A repository that publishes releases, or has its own SECURITY file, says there which versions get fixes.
 
 ## Scope
 

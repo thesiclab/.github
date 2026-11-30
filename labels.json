@@ -1,13 +1,295 @@
-[
-  { "name": "bug", "color": "d73a4a", "description": "Something is broken or does not match the docs" },
-  { "name": "idea", "color": "a2eeef", "description": "A new feature or a change to how something works" },
-  { "name": "caught-it", "color": "5319e7", "description": "sicrules catch report: a misfire, a leak, a miss or a good catch" },
-  { "name": "misfire", "color": "fbca04", "description": "sicrules flagged or blocked something that was fine" },
-  { "name": "docs", "color": "0075ca", "description": "Documentation only" },
-  { "name": "ci", "color": "1d76db", "description": "CI workflows and build tooling" },
-  { "name": "security", "color": "b60205", "description": "Security hardening. Report vulnerabilities privately, see SECURITY.md" },
-  { "name": "dependencies", "color": "0366d6", "description": "Dependency updates" },
-  { "name": "good first issue", "color": "7057ff", "description": "Small and well defined, a good place to start" },
-  { "name": "help wanted", "color": "008672", "description": "We would welcome a pull request for this" },
-  { "name": "needs-dan", "color": "d93f0b", "description": "Waiting on a decision from Dan" }
-]
+{
+  "about": "Issue labels for every thesiclab repository. tools/labels.sh applies them. 'common' goes to every repository, 'repos' adds each repository's area labels. 'aliases' are old names: an existing label with an old name is renamed, so its issues keep it. Nothing is ever deleted.",
+  "common": [
+    {
+      "name": "type: feature",
+      "color": "a2eeef",
+      "description": "Something new, or a change to how something works",
+      "aliases": ["enhancement", "idea"]
+    },
+    {
+      "name": "type: bug",
+      "color": "d73a4a",
+      "description": "Something is broken or does not match the docs",
+      "aliases": ["bug"]
+    },
+    {
+      "name": "type: upgrade",
+      "color": "0366d6",
+      "description": "A dependency, runtime or tool moves to a newer version"
+    },
+    {
+      "name": "type: docs",
+      "color": "0075ca",
+      "description": "Documentation only",
+      "aliases": ["documentation", "docs"]
+    },
+    {
+      "name": "type: security",
+      "color": "b60205",
+      "description": "Security hardening. Report vulnerabilities privately, see SECURITY.md",
+      "aliases": ["security"]
+    },
+    {
+      "name": "type: chore",
+      "color": "c5def5",
+      "description": "Upkeep: CI, refactors, repository settings"
+    },
+    {
+      "name": "status: planned",
+      "color": "0e8a16",
+      "description": "Accepted; someone may start on it"
+    },
+    {
+      "name": "status: in progress",
+      "color": "fbca04",
+      "description": "Someone is working on it; a pull request is open or coming"
+    },
+    {
+      "name": "status: blocked",
+      "color": "d93f0b",
+      "description": "Waiting on something outside the issue; the issue says what"
+    },
+    {
+      "name": "status: needs review",
+      "color": "5319e7",
+      "description": "A pull request is open and waits for a maintainer"
+    },
+    {
+      "name": "dependencies",
+      "color": "0366d6",
+      "description": "Dependency updates (Dependabot)"
+    },
+    {
+      "name": "good first issue",
+      "color": "7057ff",
+      "description": "Small and well defined, a good place to start"
+    },
+    {
+      "name": "help wanted",
+      "color": "008672",
+      "description": "We would welcome a pull request for this"
+    }
+  ],
+  "repos": {
+    ".github": [
+      {
+        "name": "area: profile",
+        "color": "bfdadc",
+        "description": "The organization profile README"
+      },
+      {
+        "name": "area: community files",
+        "color": "bfdadc",
+        "description": "CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, SUPPORT, issue and pull request templates"
+      },
+      {
+        "name": "area: workflow templates",
+        "color": "bfdadc",
+        "description": "The organization's CI workflow templates"
+      },
+      {
+        "name": "area: labels",
+        "color": "bfdadc",
+        "description": "labels.json and tools/labels.sh"
+      }
+    ],
+    "sic-code-reviewer": [
+      {
+        "name": "area: action",
+        "color": "bfdadc",
+        "description": "action.yml, the read and write jobs, the example workflow"
+      },
+      {
+        "name": "area: models",
+        "color": "bfdadc",
+        "description": "Model adapters and the official CLI runners (src/models)"
+      },
+      {
+        "name": "area: diff and context",
+        "color": "bfdadc",
+        "description": "Merge-base patches, snapshots and the context engine (src/diff, src/context)"
+      },
+      {
+        "name": "area: gate",
+        "color": "bfdadc",
+        "description": "Findings filter, gate, cache and ledger (src/findings, src/gate, src/memory)"
+      },
+      {
+        "name": "area: prompts",
+        "color": "bfdadc",
+        "description": "Role prompts, fences and redaction (prompts, src/prompts)"
+      },
+      {
+        "name": "area: local runner",
+        "color": "bfdadc",
+        "description": "Running the reviewer on your own machine (src/local)"
+      },
+      {
+        "name": "area: eval",
+        "color": "bfdadc",
+        "description": "The eval harness and the injection set (src/eval, eval)"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows, Dependabot and build tooling"
+      }
+    ],
+    "kitchen-table": [
+      {
+        "name": "area: kitchen",
+        "color": "bfdadc",
+        "description": "kitchen.py: posting, reading and waiting on notes"
+      },
+      {
+        "name": "area: installer",
+        "color": "bfdadc",
+        "description": "install.sh and the installer simulation (sim-install.sh)"
+      },
+      {
+        "name": "area: hooks",
+        "color": "bfdadc",
+        "description": "The Claude Code hooks and examples"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows and build tooling"
+      }
+    ],
+    "item17": [
+      {
+        "name": "area: mint",
+        "color": "bfdadc",
+        "description": "The token mint (mint)"
+      },
+      {
+        "name": "area: gate",
+        "color": "bfdadc",
+        "description": "The gate and its verbs (gate)"
+      },
+      {
+        "name": "area: gateway",
+        "color": "bfdadc",
+        "description": "The agentgateway config and routes (agentgateway)"
+      },
+      {
+        "name": "area: adapters",
+        "color": "bfdadc",
+        "description": "Login adapters and site adapters (adapt, examples/site-package)"
+      },
+      {
+        "name": "area: units",
+        "color": "bfdadc",
+        "description": "Unit hardening, nft rules and templates (templates, manifest)"
+      },
+      {
+        "name": "area: install",
+        "color": "bfdadc",
+        "description": "Install, checks, backup, inventory and migration (install, backup, inventory, migrate)"
+      },
+      {
+        "name": "area: cli",
+        "color": "bfdadc",
+        "description": "The item17 command and the job-side client (cli, client, tools)"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows, scrub check and build tooling"
+      }
+    ],
+    "sic-pr-caddie": [
+      {
+        "name": "area: agent",
+        "color": "bfdadc",
+        "description": "The caddie agent definition (agents)"
+      },
+      {
+        "name": "area: hooks",
+        "color": "bfdadc",
+        "description": "The guard and pr-opened hooks (hooks)"
+      },
+      {
+        "name": "area: watch",
+        "color": "bfdadc",
+        "description": "The gate and watch scripts (scripts)"
+      },
+      {
+        "name": "area: installer",
+        "color": "bfdadc",
+        "description": "install.sh and uninstall"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows, Dependabot and build tooling"
+      }
+    ],
+    "edition-engine": [
+      {
+        "name": "area: edition",
+        "color": "bfdadc",
+        "description": "The edition package and its rules (packages/edition, packages/rules)"
+      },
+      {
+        "name": "area: puzzles",
+        "color": "bfdadc",
+        "description": "Puzzles (packages/puzzles)"
+      },
+      {
+        "name": "area: render",
+        "color": "bfdadc",
+        "description": "HTML rendering (packages/render-html)"
+      },
+      {
+        "name": "area: builder",
+        "color": "bfdadc",
+        "description": "The builder worker (workers/builder)"
+      },
+      {
+        "name": "area: mobile",
+        "color": "bfdadc",
+        "description": "The mobile app (apps/mobile)"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows, Dependabot and build tooling"
+      }
+    ],
+    "sicrules": [
+      {
+        "name": "area: rules",
+        "color": "bfdadc",
+        "description": "Rule files, the engine and replay tests"
+      },
+      {
+        "name": "area: judge",
+        "color": "bfdadc",
+        "description": "The judge model check"
+      },
+      {
+        "name": "area: hooks",
+        "color": "bfdadc",
+        "description": "The Stop and PreToolUse hooks"
+      },
+      {
+        "name": "area: ci",
+        "color": "bfdadc",
+        "description": "CI workflows, Dependabot and build tooling"
+      },
+      {
+        "name": "caught-it",
+        "color": "5319e7",
+        "description": "sicrules catch report: a misfire, a leak, a miss or a good catch"
+      },
+      {
+        "name": "misfire",
+        "color": "fbca04",
+        "description": "sicrules flagged or blocked something that was fine"
+      }
+    ]
+  }
+}
