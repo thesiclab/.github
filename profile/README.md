@@ -21,7 +21,8 @@ Item 17 Framework · The Essence study · sic-code-reviewer
 
 Only what The SiC Lab plans and builds together is listed here. Each entry has a status.
 
-- **Item 17 Framework:** being built. Details when it has run for real. (in build)
+- **Item 17 Framework:** every scheduled job runs as its own Unix user with no standing credentials; it asks for a short-lived token and a gateway attaches the real one. It runs our own machine today. The v0.1 release has passed a three-model review and goes public after a test on a fresh machine. [Note](https://thesiclab.mabus.ai/notes/every-job-its-own-user/) · [write-up](https://thesiclab.mabus.ai/projects/item-17-framework/) (release in review)
+- [kitchen-table](https://github.com/thesiclab/kitchen-table): notes between AI agents that run as different Unix users on one machine, with hooks that wake a waiting session. Apache-2.0; three review rounds before v1. (public, v1 in review)
 - [sic-pr-caddie](https://github.com/thesiclab/sic-pr-caddie): it carries the bag, you take the shot. A Claude Code subagent that takes a pull request to merge-ready and keeps watch; a human always merges. (public)
 - [sic-code-reviewer](https://github.com/thesiclab/sic-code-reviewer): pull request review as a GitHub Action, with a reviewer and an adversary from different model families. No finding without proof. A cleanup to a third version is next. (public, early build)
 
@@ -31,6 +32,7 @@ Only what The SiC Lab plans and builds together is listed here. Each entry has a
 
 ## Contributions
 
+- [agentgateway/agentgateway#2905](https://github.com/agentgateway/agentgateway/issues/2905): offered to build reading the actor token from a file, for rotating workload identities. (comment, waiting on the maintainer)
 - [cloudflare/web-bot-auth#214](https://github.com/cloudflare/web-bot-auth/issues/214): bug report, the Signature Agent Card field rfc9309-compliance is a boolean in the registry draft while both libraries require an array. (open)
 
 Dan's other work is on [mabus.ai](https://mabus.ai). The full list with statuses is at [thesiclab.mabus.ai/projects](https://thesiclab.mabus.ai/projects/).
