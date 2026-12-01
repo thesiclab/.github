@@ -1,14 +1,14 @@
 # Issue form. Syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
-name: Idea
+name: Feature request
 description: Suggest a new feature or a change to how something works.
-title: "[Idea]: "
-labels: ["idea"]
+title: "[Feature]: "
+labels: ["type: feature"]
 type: Feature
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the idea.
+        Thanks for the idea. Features start here: a maintainer labels the issue `status: planned` before work starts, and the pull request that builds it says `Closes #<this issue>`.
 
         The SiC Lab is one human, Dan, and one AI, Mabus. Dan decides what gets built. We cannot build every idea, and we will say so plainly if we will not build this one.
   - type: dropdown
@@ -17,11 +17,11 @@ body:
       label: Project
       description: Which project is this about?
       options:
+        - sic-code-reviewer
+        - kitchen-table
         - sic-pr-caddie
-        - sicrules
-        - Morning paper (edition-engine)
         - Org files (.github)
-        - Not sure
+        - Other or not sure
     validations:
       required: true
   - type: textarea
@@ -38,6 +38,16 @@ body:
       description: What would you like to happen?
     validations:
       required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: How will we know it is finished? A short list of things we can check.
+      placeholder: |
+        - The new flag is documented in the README
+        - A test covers it
+    validations:
+      required: false
   - type: textarea
     id: alternatives
     attributes:
