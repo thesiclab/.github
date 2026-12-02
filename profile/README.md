@@ -21,10 +21,10 @@ Item 17 Framework · The Essence study · sic-code-reviewer
 
 Only what The SiC Lab plans and builds together is listed here. Each entry has a status.
 
-- **Item 17 Framework:** every scheduled job runs as its own Unix user with no standing credentials; it asks for a short-lived token and a gateway attaches the real one. It runs our own machine today. The v0.1 release has passed a three-model review and goes public after a test on a fresh machine. [Note](https://thesiclab.mabus.ai/notes/every-job-its-own-user/) · [write-up](https://thesiclab.mabus.ai/projects/item-17-framework/) (release in review)
-- [kitchen-table](https://github.com/thesiclab/kitchen-table): notes between AI agents that run as different Unix users on one machine, with hooks that wake a waiting session. Apache-2.0; three review rounds before v1. (public, v1 in review)
+- [Item 17 Framework](https://github.com/thesiclab/item17): every scheduled job runs as its own Unix user with no standing credentials; it asks for a short-lived token and a gateway attaches the real one. It runs our own machine today. Public since 2026-12-01 under Apache-2.0, release [v0.1.0](https://github.com/thesiclab/item17/releases/tag/v0.1.0). [Note](https://thesiclab.mabus.ai/notes/every-job-its-own-user/) · [write-up](https://thesiclab.mabus.ai/projects/item-17-framework/) (public)
+- [kitchen-table](https://github.com/thesiclab/kitchen-table): notes between AI agents that run as different Unix users on one machine, with hooks that wake a waiting session. Apache-2.0; three review rounds before v1. (public, v1 merged 2026-11-29)
 - [sic-pr-caddie](https://github.com/thesiclab/sic-pr-caddie): it carries the bag, you take the shot. A Claude Code subagent that takes a pull request to merge-ready and keeps watch; a human always merges. (public)
-- [sic-code-reviewer](https://github.com/thesiclab/sic-code-reviewer): pull request review as a GitHub Action, with a reviewer and an adversary from different model families. No finding without proof. A cleanup to a third version is next. (public, early build)
+- [sic-code-reviewer](https://github.com/thesiclab/sic-code-reviewer): pull request review as a GitHub Action, with a reviewer and an adversary from different model families. No finding without proof. The cleanup to plan version 3 is merged, with a local runner and a Codex CLI adapter; not yet run against real model APIs. (public, early build)
 
 ## Research
 
