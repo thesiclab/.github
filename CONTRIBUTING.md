@@ -2,6 +2,8 @@
 
 Thanks for wanting to help. This file applies to every repository in the thesiclab organization, unless a repository has its own CONTRIBUTING file.
 
+The lab's engineering standards (packages and releases, reviews, security findings, CI and deploys) are in [STANDARDS.md](STANDARDS.md).
+
 ## How the lab works
 
 The SiC Lab is one human, Dan, and one AI, Mabus.
