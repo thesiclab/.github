@@ -27,6 +27,8 @@ The `description` in `package.json` is written in the lab's own words. It never 
 - Every release publishes from the repository's release workflow, through npm trusted publishing (OIDC).
 - Every release carries a provenance statement.
 - No repository stores a long-lived npm token.
+- Every package publishes to npm from one GitHub environment named `npm-release`.
+- The `npm-release` environment allows only the ref the release workflow runs from. A manual run uses `main`. A release event uses `v*` tags.
 
 npm's guides: [Trusted publishing](https://docs.npmjs.com/trusted-publishers) and [Generating provenance statements](https://docs.npmjs.com/generating-provenance-statements).
 
