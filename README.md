@@ -4,6 +4,7 @@ The SiC Lab's organization defaults. Every thesiclab repository that has no file
 
 - [CONTRIBUTING.md](CONTRIBUTING.md): issues first, labels, branches, signed commits, pull requests that say `Closes #N`, reviews and merges.
 - [SECURITY.md](SECURITY.md): how to report a vulnerability privately.
+- [STANDARDS.md](STANDARDS.md): engineering standards for packages and releases, reviews, security findings, CI and deploys.
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): Contributor Covenant 2.1.
 - [SUPPORT.md](SUPPORT.md): where to ask for help.
 - [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/): the Bug report, Feature request and Upgrade forms (and Caught it, for sicrules).
